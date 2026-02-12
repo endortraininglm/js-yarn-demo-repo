@@ -1,0 +1,23 @@
+{
+  "name": "js-yarn-demo-repo",
+  "version": "1.0.0",
+  "description": "A sample Node.js project with known vulnerabilities for SCA testing",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "keywords": [
+    "demo",
+    "vulnerable",
+    "sca",
+    "yarn"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "minimist": "0.0.8",
+    "lodash": "4.17.11",
+    "qs": "6.5.1"
+  }
+}
